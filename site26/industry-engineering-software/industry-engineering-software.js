@@ -78,15 +78,6 @@
   window.addEventListener('resize', reserve);
   if(document.fonts && document.fonts.ready) document.fonts.ready.then(reserve);
 
-  /* motion: split the title into masked words, rise when in view, replay on click */
-  var mo = document.getElementById('moStage'), mt = document.getElementById('moTitle');
-  var words = mt.innerHTML.replace(/&nbsp;/g, '\u00a0').split(' ');
-  mt.innerHTML = words.map(function(w, i){ return '<span class="rv-w"><span style="--i:' + i + '">' + w + '</span></span>'; }).join(' ');
-  function play(){ mo.classList.remove('mo-on'); void mo.offsetWidth; requestAnimationFrame(function(){ mo.classList.add('mo-on'); }); }
-  if(reduce || !('IntersectionObserver' in window)){ mo.classList.add('mo-on'); }
-  else { var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ play(); io.disconnect(); } }); }, {threshold:.5}); io.observe(mo); }
-  document.getElementById('moReplay').addEventListener('click', play);
-
 })();
 ;
 (function(){var v=document.querySelector('.whero__bg');if(!v)return;var m=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)');
@@ -180,4 +171,20 @@ function set(){if(m&&m.matches){v.pause();v.removeAttribute('autoplay');}else{va
     vis.forEach(function(el, i){ el.style.setProperty('--rvd', Math.min(i * .08, .4).toFixed(2) + 's'); el.classList.add(el.classList.contains('rv-rise') ? 'in' : 'rv-in'); io.unobserve(el); });
   }, {rootMargin: '0px 0px -8% 0px', threshold: .12});
   items.concat(later).forEach(function(el){ io.observe(el); });
+})();
+;
+/* cta + footer rollout: how far the panel has risen over the pinned band, 0 to 1 */
+(function(){
+  var foot = document.querySelector('.foot--dl'), wrap = foot && foot.querySelector(':scope > .frame'); if(!wrap || !document.documentElement.classList.contains('rv-on')) return;
+  var tick = false, last = -1;
+  function run(){
+    tick = false;
+    var vh = innerHeight, r = wrap.getBoundingClientRect(), ci = foot.querySelector('.pcta__in'), c = ci && ci.getBoundingClientRect();
+    var z = Math.max(c ? c.top : vh * .45, vh - r.height + 1), a = Math.min(vh, (c ? c.bottom : vh * .6) + vh * .12);
+    if(a - z < 120) a = z + 120;
+    var p = Math.max(0, Math.min(1, (a - r.top) / (a - z)));
+    if(Math.abs(p - last) > .004){ last = p; foot.style.setProperty('--fb', p.toFixed(3)); }
+  }
+  addEventListener('scroll', function(){ if(!tick){ tick = true; requestAnimationFrame(run); } }, { passive: true });
+  addEventListener('resize', run); run();
 })();
