@@ -1,0 +1,17 @@
+# jsDelivr refuses to serve a GitHub repo version whose files total more than 50 MiB
+# (52,428,800 bytes). This fails the push check (and GitHub emails the pusher) once the
+# repo passes 47 MiB, so there is time to act before images start breaking.
+name: size-guard
+on: [push]
+jobs:
+  size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check total size of tracked files
+        run: |
+          total=$(git ls-files -z | xargs -0 stat -c %s | awk '{s+=$1} END{print s}')
+          limit=52428800; warn=49283072
+          echo "Total: $total bytes ($((total/1048576)) MiB). jsDelivr limit: $limit bytes (50 MiB)."
+          if [ "$total" -ge "$limit" ]; then echo "::error::Over jsDelivr's 50 MiB limit: files at this commit will not load."; exit 1; fi
+          if [ "$total" -ge "$warn" ]; then echo "::error::Within 3 MiB of jsDelivr's 50 MiB limit. Move or remove files before the next upload."; exit 1; fi
