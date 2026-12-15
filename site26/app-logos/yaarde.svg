@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.2.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 206 206" style="enable-background:new 0 0 206 206;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:#1A0AEF;}
+	.st1{fill:#F9F9F9;}
+	.st2{fill:#F2A319;}
+	.st3{fill:#62725F;}
+	.st4{fill-rule:evenodd;clip-rule:evenodd;fill:#F9F9F9;}
+</style>
+<g id="Page-1">
+	<g id="Desktop" transform="translate(-80.000000, -1020.000000)">
+		<g id="Asaas" transform="translate(80.000300, 1019.999900)">
+			<path id="Fill-2" class="st0" d="M205.5,102.8c0,56.8-46,102.8-102.8,102.8S0,159.5,0,102.8S46,0,102.8,0S205.5,46,205.5,102.8"
+				/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path class="st1" d="M57.9,68.2c-7.7,9.4-12.2,21.5-12.2,34.6s4.6,25.1,12.2,34.6l34.6-34.6L57.9,68.2z"/>
+		<path class="st1" d="M143.4,137.3c7.7-9.4,12.2-21.5,12.2-34.6s-4.6-25.1-12.2-34.6l-34.6,34.6L143.4,137.3z"/>
+		<path class="st2" d="M135.2,60c-9.4-7.7-21.5-12.2-34.6-12.2c-13.1,0-25.1,4.6-34.6,12.2l34.6,34.6L135.2,60z"/>
+		<path class="st2" d="M66.1,145.5c9.4,7.7,21.5,12.2,34.6,12.2c13.1,0,25.1-4.6,34.6-12.2l-34.6-34.6L66.1,145.5z"/>
+		
+			<rect x="94.9" y="97" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -43.1788 101.2726)" class="st3" width="11.5" height="11.5"/>
+	</g>
+	<circle class="st0" cx="100.7" cy="102.8" r="31.3"/>
+	<circle class="st4" cx="100.7" cy="102.8" r="21.7"/>
+	<circle class="st0" cx="100.7" cy="102.8" r="6.1"/>
+	<polyline class="st1" points="126.5,85.1 161,50.2 147.3,95.7 	"/>
+	<polyline class="st2" points="82.9,76.9 46.4,44 92.4,55.5 	"/>
+	<polyline class="st2" points="118.4,128.7 154.9,161.5 108.9,150 	"/>
+	<polyline class="st1" points="74.9,120.4 41.1,154.1 56.7,104.7 	"/>
+</g>
+</svg>

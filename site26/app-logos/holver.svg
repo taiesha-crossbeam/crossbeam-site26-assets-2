@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="207px" height="208px" viewBox="0 0 207 208" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Holver</title>
+    <defs>
+        <polygon id="path-1" points="0.000542376193 0.762 206.238458 0.762 206.238458 206.999474 0.000542376193 206.999474"></polygon>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop" transform="translate(-1180.000000, -60.000000)">
+            <g id="Group-14" transform="translate(1180.000000, 60.238000)">
+                <g id="Group-5">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="Clip-4"></g>
+                    <path d="M206.234,102.932 C206.758,159.88 161.017,206.471 104.068,206.995 C47.119,207.52 0.528,161.779 0.005,104.829 C-0.519,47.881 45.221,1.29 102.17,0.766 C159.119,0.242 205.71,45.983 206.234,102.932" id="Fill-3" fill="#ED1E79" mask="url(#mask-2)"></path>
+                </g>
+                <polygon id="Fill-6" fill="#FFFFFF" points="90.858 145.7113 66.094 133.9463 66.094 45.2873 90.858 33.5233"></polygon>
+                <polygon id="Fill-8" fill="#FFFFFF" points="114.1139 33.5228 138.8779 45.2878 138.8779 133.9468 114.1139 145.7108"></polygon>
+                <polygon id="Fill-10" fill="#FFFFFF" points="159.2101 77.6557 147.2601 102.3307 58.6031 101.6667 47.0241 76.8157"></polygon>
+                <path d="M103.1173,162.8226 C88.7063,162.8226 75.3823,158.2016 64.5153,150.3796 L64.5153,171.3106 C75.8753,177.8796 89.0513,181.6576 103.1173,181.6576 C116.3133,181.6576 128.7333,178.3416 139.5993,172.5086 L139.5993,151.8506 C129.1393,158.7786 116.6033,162.8226 103.1173,162.8226" id="Fill-12" fill="#FFFFFF"></path>
+            </g>
+        </g>
+    </g>
+</svg>
